@@ -160,3 +160,36 @@
 //     return (result)
 // }
 // capitalize("oRange");
+
+//--------------------For Loop--------------
+// console.log("Countdown from 10")
+// for(let i = 10 ; i>0; i--){    //initialise;condition;final-exp
+//     console.log(i)
+// }
+// console.log("Blast off!")
+
+// ------------------While loop-----------------
+// let i = 0;                          //initialise
+// while(i<3){                         //condition
+//     console.log(`number ${i}`);
+//     i++;                            //final-exp
+// }
+
+// ------------do while-------------
+// let i;
+// do{
+//     i = +(prompt("Enter a number greater than 100"))
+// }while(i<=100 || i )
+// console.log(i)
+
+// --------Nested loop and label
+// let n = +(prompt("Enter a number upto which prime number needed"))
+// prime:
+// for(let i = 2; i<=n ; i++){
+//     for(let j = 2; j< i; j++){
+//       if(i%j == 0){
+//             continue prime;
+//         }
+//     }
+//     console.log(i)
+// }
