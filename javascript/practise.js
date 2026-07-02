@@ -193,3 +193,38 @@
 //     }
 //     console.log(i)
 // }
+
+// ----------------Arrays------------
+// -----------Map,filter,reduce---------
+
+// let arr = [1,2,3,4,5,6]
+// let evenArr = arr.filter((eachItem) => eachItem % 2 === 0)
+// let tripleArr = evenArr.map((item) => item*3)
+// let sumTripleEven = tripleArr.reduce((initial,final) => initial+final, 0)
+// console.log(sumTripleEven)
+
+// ---------------More methods
+// function camelize(str){
+//    return str                    //chaining of return
+//    .split('-')                   //split converts to array
+//    .join('')                     //join converts to string
+// }
+// let word1 = "blink-it"
+// console.log(camelize(word1))
+
+// ----
+// let arr = [5, 2, 1, -10, 8];
+// arr.sort()                       //sort() and reverse()
+// arr.reverse()
+// console.log( arr); // 8, 5, 2, 1, -10
+
+// function copySorted(arr){
+//     return arr
+//     .slice()                     //slice() to copy an array
+//     .sort()
+// }
+// let arr = ["HTML", "JavaScript", "CSS"];
+// let sorted = copySorted(arr)
+// console.log(arr)
+// console.log(sorted)
+
